@@ -21,7 +21,7 @@ _Last updated: 2026-11-22. Deadline: 2026-11-23._
 ## Remaining
 | Item | Owner | Note |
 |---|---|---|
-| Walkthrough recording (3–5 min) or live-demo prep | applicant | Script in INTERVIEW_PREPARATION.md |
+| Walkthrough recording (3–5 min) or live-demo prep | applicant | Private notes, not in this repository |
 | Reply to Catalist with links | applicant | Decide where to host the repo (private by default; don't publish the transcripts or questions) |
 | Commit the other session's UI accessibility pass (static/ + tests/test_ui_accessibility.py) | applicant | Left uncommitted on purpose by that session |
 

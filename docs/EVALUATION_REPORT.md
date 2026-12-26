@@ -8,7 +8,7 @@ _All numbers are measured on 2026-11-22 with Claude Haiku 5.5 (extraction at eff
 | Meetings ingested | 138/138 (676,745 words, 48,148 turns, 5,052 chunks) | `ingest_report_pass1.json`, `_pass2.json` |
 | Memory extracted | 3,379 items in 1,293 threads; **98.9% verifiable** (3,341 items have ≥1 quote verified against the transcript) | DB |
 | Extraction quotes | 3,388 proposed by the model → 3,305 exact, 41 repaired by code, 42 rejected (98.8% usable) | ingest reports |
-| **Catalist 25: citations** | **70/70 verbatim-valid** (grader-equivalent check), every answer 1–3 citations, ≤3 sentences, 23/25 cite ≥2 meetings | `check-answers`, `catalist_cases.json` |
+| **Catalist 25: citations** | **70/70 verbatim-valid** (grader-equivalent check), every answer 1–3 citations, ≤3 sentences, 23/25 cite ≥2 meetings | `check-answers` |
 | Catalist 25: completion | 25/25 `answered`; mean 4.0 model steps, 4.2 tool calls; median 10 s; $0.041 for all 25 | `run_20261122_160536` |
 | TS3012 brief | 4 sections, 34/34 citations valid, built from meetings a–c only | `answers.json`, `brief.json` |
 | **Gold set (12, hand-checked)** | **Human read: 9 correct, 2 mostly correct, 1 wrong**, in both the run before and the run after the role fix; the role error inside G-IS1000-1 is gone after the fix. Key-fact proxy 0.875 → 0.833 (run-to-run variance in which details are included); 100% citations valid; 100% cite a gold meeting | `gold_eval_20261122_160739.json`, `gold_eval_20261122_162506.json` (after role fix) |

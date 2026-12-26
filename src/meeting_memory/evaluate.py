@@ -197,7 +197,7 @@ def check_answers(args, settings) -> None:
             print(r)
 
 
-# What each Catalist question exercises (from docs/QUESTION_ANALYSIS.md). Tags only:
+# What each Catalist question exercises. Tags only:
 # the expected answers are held back by Catalist and are not reconstructed here.
 CATALIST_TAGS = {
     "Q01": "change,reason", "Q02": "change,reason", "Q03": "attribution,change", "Q04": "change,numbers",

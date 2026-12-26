@@ -4,6 +4,11 @@
 *.zip
 *.pdf
 data/
+# Contain the assessment questions or private notes; kept locally only
+docs/INTERVIEW_PREPARATION.md
+docs/QUESTION_ANALYSIS.md
+evaluation/catalist_cases.json
+evaluation/results/run_*/agent_runs.json
 # Generated
 var/
 __pycache__/
